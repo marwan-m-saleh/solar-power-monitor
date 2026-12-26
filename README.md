@@ -43,12 +43,14 @@ In Proteus, voltage was within 0.1 V of the reference and temperature within 0.2
 
 ![Breadboard build showing temperature and light](docs/images/hardware-environment-page.jpg)
 
+More detail is in the [report](docs/report.pdf) and [slides](docs/slides.pdf).
+
 ## Layout
 
 ```
 firmware/     STM32CubeIDE project (application code is in Core/Src/main.c)
 simulation/   Proteus schematic
-docs/images/  photos, schematic and block diagram
+docs/         report, slides, photos and diagrams
 ```
 
 ## About
