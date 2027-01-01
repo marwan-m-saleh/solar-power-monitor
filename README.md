@@ -55,6 +55,6 @@ docs/         report, slides, photos and diagrams
 
 ## About
 
-University project for CSE351 Real Time Embedded Systems Design, MSA University, Fall 2026.
+University project for CSE351 Real Time Embedded Systems Design, MSA University, Fall 2026. A team project: Marwan Saleh wrote the embedded C program and the ADC configuration.
 
 `firmware/Drivers` contains STMicroelectronics and Arm code under its own licences, included in those folders.
